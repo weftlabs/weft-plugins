@@ -42,7 +42,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
     "@types/node": "^24.19.5",
-    "openclaw": "2026.12.18",
+    "openclaw": "2026.12.20",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
     "vite": "^8.4.6",

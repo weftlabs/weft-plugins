@@ -13,3 +13,7 @@ minimumReleaseAgeExclude:
   - "@weft-labs/sdk"
 trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 525960
+
+# Remove when the host pins a patched ws release.
+overrides:
+  "openclaw@2026.12.18>ws": 8.23.4

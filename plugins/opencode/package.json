@@ -28,7 +28,7 @@
     "@weftlabs/sdk": "0.32.16"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.12",
     "@types/node": "^24.13.6",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
